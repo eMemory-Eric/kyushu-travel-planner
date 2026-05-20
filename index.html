@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>北九州 5 日 JR 奢華鐵道與溫泉之旅 | 行程規劃器</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       APP HEADER
+       ========================================== -->
+  <header>
+    <div class="header-badge">JR Kyushu Adventure</div>
+    <h1>Kyushu Journey</h1>
+    <p class="header-subtitle">北九州 5 日 JR 觀光列車與溫泉美食深度行程</p>
+    <div class="header-meta-tags">
+      <div class="meta-tag"><i class="en-font">📅</i> 5 天 4 夜</div>
+      <div class="meta-tag jr-pass"><i class="en-font">🚄</i> JR Pass 北九州 3 日券</div>
+      <div class="meta-tag"><i class="en-font">🌸</i> 溫泉與美食高 CP 值奢華體驗</div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       NAVIGATION BAR
+       ========================================== -->
+  <div class="nav-container">
+    <nav class="nav-bar">
+      <div class="nav-item active" data-target="itinerary-section">🗺️ 行程與地圖</div>
+      <div class="nav-item" data-target="budget-section">💰 預算計算機</div>
+      <div class="nav-item" data-target="gourmet-section">🍜 九州美食</div>
+      <div class="nav-item" data-target="checklist-section">🎒 行前打包</div>
+      <div class="nav-item" data-target="phrase-section">🗣️ 實用日語</div>
+    </nav>
+  </div>
+
+  <!-- ==========================================
+       MAIN CONTENT CONTAINER
+       ========================================== -->
+  <main class="main-wrapper">
+
+    <!-- ==========================================
+         SECTION: ITINERARY & ROUTE MAP
+         ========================================== -->
+    <section id="itinerary-section" class="content-section active">
+      <div class="section-header">
+        <h2 class="section-title"><span>01.</span> 行程與路線地圖</h2>
+        <p class="section-desc">透過 JR 觀光列車串聯福岡、由布院、別府與熊本，點擊下方天數查看每日推薦詳細路線。</p>
+      </div>
+
+      <div class="itinerary-grid">
+        <!-- Timeline Side -->
+        <div class="timeline-container">
+          <!-- Days Selector -->
+          <div class="days-selector">
+            <button class="day-btn active" data-day="1">DAY 1</button>
+            <button class="day-btn" data-day="2">DAY 2</button>
+            <button class="day-btn" data-day="3">DAY 3</button>
+            <button class="day-btn" data-day="4">DAY 4</button>
+            <button class="day-btn" data-day="5">DAY 5</button>
+          </div>
+
+          <!-- Timeline Content Panels -->
+          <div class="timeline">
+
+            <!-- Day 1 Card -->
+            <div id="day-card-1" class="day-card glass-panel active">
+              <div class="day-info-bar">
+                <div>
+                  <div class="day-num">DAY 1</div>
+                  <div class="day-route">台灣 ➔ 福岡機場 ➔ 博多 ➔ 天神</div>
+                </div>
+                <div class="day-meta-info">
+                  <span>🚇 地鐵 260 JPY</span>
+                </div>
+              </div>
+              <div class="day-content">
+                <div class="time-slot morning">
+                  <div class="slot-icon">✈️</div>
+                  <div class="slot-body">
+                    <div class="slot-time-title">
+                      <span class="slot-title">抵達福岡機場，搭乘地鐵至博多</span>
+                      <span class="slot-time">上午 / 中午</span>
+                    </div>
+                    <p class="slot-desc">降落福岡機場後，搭乘機場接駁巴士至國內線航廈，隨後轉乘福岡市營地下鐵，僅需 5 分鐘（2 站）即可直達「博多車站」。</p>
+                    <div class="slot-tips">💡 抵達博多站後，先前往 JR 綠色窗口（綠色標誌）兌換您的 **JR Pass 北九州鐵路周遊券**，並劃位預約明天的「由布院之森」車票。</div>
+                  </div>
+                </div>
+
+                <div class="time-slot afternoon">
+                  <div class="slot-icon">🛍️</div>
+                  <div class="slot-body">
+                    <div class="slot-time-title">
+                      <span class="slot-title">天神萬事屋購物與大濠公園散步</span>
+                      <span class="slot-time">14:00 - 18:00</span>
+                    </div>
+                    <p class="slot-desc">入住博多車站步行 3 分鐘的高 CP 值商旅（如 Richmond Hotel 或 JR Blossom）。下午搭地鐵前往天神商圈，逛大丸百貨、PARCO，或去市區綠洲「大濠公園」享用湖畔星巴克咖啡。</p>
+                  </div>
+                </div>
+
+                <div class="time-slot evening">
+                  <div class="slot-icon">🍢</div>
+                  <div class="slot-body">
+                    <div class="slot-time-title">
+                      <span class="slot-title">中洲川端「屋台街」深夜食堂體驗</span>
+                      <span class="slot-time">19:30 - Late</span>
+                    </div>
+                    <p class="slot-desc">晚餐漫步前往那珂川畔的中洲屋台，這裡是一排排極具地方特色的日式路邊攤。點一碗正宗的博多豚骨拉麵、香噴噴的烤雞肉串與明太子煎蛋捲，配上一杯梅酒或啤酒。</p>
+                    <div class="slot-tips">⭐ 屋台美食推薦：明太子玉子燒（明太玉子焼き）是來中洲必點的招牌菜！</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Day 2 Card -->
+            <div id="day-card-2" class="day-card glass-panel">
+              <div class="day-info-bar">
+                <div>
+                  <div class="day-num">DAY 2</div>
+                  <div class="day-route">博多 ➔ 太宰府天滿宮 ➔ 由布院溫泉</div>
+                </div>
+                <div class="day-meta-info">
+                  <span>🚄 JR Pass 啟用日</span>
+                </div>
+              </div>
+              <div class="day-content">
+                <div class="time-slot morning">
+                  <div class="slot-icon">🏯</div>
+                  <div class="slot-body">
+                    <div class="slot-time-title">
+                      <span class="slot-title">太宰府天滿宮參拜與特色星巴克</span>
+                      <span class="slot-time">08:30 - 11:30</span>
+                    </div>
+                    <p class="slot-desc">早上從博多站搭乘旅人號電車（西鐵）前往歷史悠久的太宰府天滿宮。求學業與仕途順利，欣賞由知名建築師隈研吾設計的木質卡榫星巴克，並在參道上品嚐剛烤好的「梅枝餅」。</p>
+                  </div>
+                </div>
+
+                <!-- Train Highlight -->
+                <div class="train-highlight">
+                  <span class="train-train-icon">🚄</span>
+                  <div class="train-body">
+                    <h4>九州超人氣綠色精靈：由布院之森 (Yufuin no Mori)</h4>
+                    <p>預計搭乘 14:38 從博多出發的由布院之森。車廂內部採全木質溫馨裝潢，大片景觀窗能飽覽慈恩瀑布等山間美景，務必前往吧檯購買限定大豆冰淇淋與B-Speak瑞士捲！</p>
+                  </div>
+                </div>
+
+                <div class="time-slot afternoon">
+                  <div class="slot-icon">🍂</div>
+                  <div class="slot-body">
+                    <div class="slot-time-title">
+                      <span class="slot-title">抵達由布院，金鱗湖夢幻散策</span>
+                      <span class="slot-time">16:30 - 18:00</span>
+                    </div>
+                    <p class="slot-desc">由布院之森抵達後，先至旅館 Check-in。隨後漫步至由布院的地標「金鱗湖」，夕陽斜射在湖面上，波光粼粼如金魚鱗片般閃耀。秋季湖面會起一層夢幻的晨霧，非常美麗。</p>
+                  </div>
+                </div>
+
+                <div class="time-slot evening">
+                  <div class="slot-icon">♨️</div>
+                  <div class="slot-body">
+                    <div class="slot-time-title">
+                      <span class="slot-title">入住日式露天溫泉旅館，享受「一泊二食」懷石料理</span>
+                      <span class="slot-time">18:30 - 21:30</span>
+                    </div>
+                    <p class="slot-desc">入住由布院的高 CP 值溫泉旅館（如御宿八里或仙洞，提供極佳的露天風呂）。晚餐享用由豐後牛、當地山菜所組成的精緻「懷石料理」，接著泡在滑嫩的溫泉中，洗去一身疲憊。</p>
+                    <div class="slot-tips">⭐ 溫泉禮儀：進入浴池前必須先徹底淋浴洗淨身體，且浴巾不可放入水池中喔！</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Day 3 Card -->
+            <div id="day-card-3" class="day-card glass-panel">
+              <div class="day-info-bar">
+                <div>
+                  <div class="day-num">DAY 3</div>
+                  <div class="day-route">由布院 ➔ 別府地獄溫泉 ➔ 熊本市</div>
+                </div>
+                <div class="day-meta-info">
+                  <span>🚄 JR Pass 適用</span>
+                </div>
+              </div>
+              <div class="day-content">
+                <div class="time-slot morning">
+                  <div class="slot-icon">🍳</div>
+                  <div class="slot-body">
+                    <div class="slot-time-title">
+                      <span class="slot-title">由布院湯之坪街道逛街吃美食</span>
+                      <span class="slot-time">09:00 - 11:30</span>
+                    </div>
+                    <p class="slot-desc">早晨在湖畔散步後，前往「湯之坪街道」展開童話小鎮之旅。品嚐金賞可樂餅、Milch起司蛋糕、醬油仙貝。午餐推薦排隊釜飯名店「由布まぶし 心」的炭烤豐後牛釜飯三吃！</p>
+                  </div>
+                </div>
+
+                <div class="time-slot afternoon">
+                  <div class="slot-icon">😈</div>
+                  <div class="slot-body">
+                    <div class="slot-time-title">
+                      <span class="slot-title">別府地獄溫泉巡禮（海地獄 & 血池地獄）</span>
+                      <span class="slot-time">12:30 - 15:30</span>
+                    </div>
+                    <p class="slot-desc">搭乘 JR 抵達別府。造訪神奇的溫泉奇觀「地獄八景」：蔚藍如海的「海地獄」（可泡免費足湯並品嚐極樂饅頭）、以及赤紅如血池的「血池地獄」，感受地球澎湃的火山能量。</p>
+                  </div>
+                </div>
+
+                <div class="time-slot evening">
+                  <div class="slot-icon">🏯</div>
+                  <div class="slot-body">
+                    <div class="slot-time-title">
+                      <span class="slot-title">搭乘 JR 新幹線直奔熊本，入住車站精品商旅</span>
+                      <span class="slot-time">16:30 - 19:30</span>
+                    </div>
+                    <p class="slot-desc">搭乘特急 Sonic 列車返回博多轉乘新幹線，或經大分直奔「熊本市」（新幹線車程僅需 38 分鐘）。入住車站旁的 Richmond Hotel，晚餐前往下通商店街，大口品嚐熊本正宗的「馬肉刺身」或「赤牛丼」。</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Day 4 Card -->
+            <div id="day-card-4" class="day-card glass-panel">
+              <div class="day-info-bar">
+                <div>
+                  <div class="day-num">DAY 4</div>
+                  <div class="day-route">熊本 ➔ 熊本城 ➔ 阿蘇火山自然探秘 ➔ 博多</div>
+                </div>
+                <div class="day-meta-info">
+                  <span>🚄 JR Pass 適用</span>
+                </div>
+              </div>
+              <div class="day-content">
+                <div class="time-slot morning">
+                  <div class="slot-icon">🏯</div>
+                  <div class="slot-body">
+                    <div class="slot-time-title">
+                      <span class="slot-title">雄偉熊本城與櫻之馬場城彩苑</span>
+                      <span class="slot-time">08:30 - 11:30</span>
+                    </div>
+                    <p class="slot-desc">早晨造訪日本三大名城之一的「熊本城」。歷經 2016 地震修復後的全新天守閣，不僅壯麗，內部更增設了高科技互動展覽。隨後到城下的「櫻之馬場城彩苑」品嚐特色小吃。</p>
+                  </div>
+                </div>
+
+                <div class="time-slot afternoon">
+                  <div class="slot-icon">🌋</div>
+                  <div class="slot-body">
+                    <div class="slot-time-title">
+                      <span class="slot-title">阿蘇草千里與阿蘇中岳活火山口</span>
+                      <span class="slot-time">12:00 - 16:30</span>
+                    </div>
+                    <p class="slot-desc">搭乘 JR 阿蘇男孩號或阿蘇特急列車，前往浩瀚的阿蘇火山區。在「草千里」巨大的翠綠草原上遠眺冒煙的阿蘇活火山，並搭乘接駁車直達中岳火山口邊緣，俯瞰翠綠色的滾燙酸性湖，景色無比震撼！</p>
+                    <div class="slot-tips">⚠️ 阿蘇火山為活火山，火山口開放狀況會受有害氣體（SO2）濃度影響，出發前務必上網查詢當日警戒級別。</div>
+                  </div>
+                </div>
+
+                <div class="time-slot evening">
+                  <div class="slot-icon">🍲</div>
+                  <div class="slot-body">
+                    <div class="slot-time-title">
+                      <span class="slot-title">返抵博多，享用博多牛腸鍋</span>
+                      <span class="slot-time">18:30 - 21:00</span>
+                    </div>
+                    <p class="slot-desc">搭乘新幹線回到福岡博多。晚餐享用期待已久的九州名產「博多牛腸鍋（Motsunabe）」，肥美的牛小腸鋪滿韭菜、高麗菜與大蒜，湯頭濃郁鮮美，最後加入強棒麵收尾，簡直人間美味！</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Day 5 Card -->
+            <div id="day-card-5" class="day-card glass-panel">
+              <div class="day-info-bar">
+                <div>
+                  <div class="day-num">DAY 5</div>
+                  <div class="day-route">博多車站伴手禮採購 ➔ 福岡機場 ➔ 台灣</div>
+                </div>
+                <div class="day-meta-info">
+                  <span>🚇 地鐵 260 JPY</span>
+                </div>
+              </div>
+              <div class="day-content">
+                <div class="time-slot morning">
+                  <div class="slot-icon">🎁</div>
+                  <div class="slot-body">
+                    <div class="slot-time-title">
+                      <span class="slot-title">博多車站最後大採購與伴手禮名街</span>
+                      <span class="slot-time">09:00 - 12:00</span>
+                    </div>
+                    <p class="slot-desc">利用回台前的最後幾個小時，在博多車站 AMU PLAZA 與 HANKYU 百貨進行瘋狂購物。前往名品街購買「博多通布丁（博多通りもん）」、明太子仙貝（めんべい）以及辣明太子罐頭。</p>
+                  </div>
+                </div>
+
+                <div class="time-slot afternoon">
+                  <div class="slot-icon">✈️</div>
+                  <div class="slot-body">
+                    <div class="slot-time-title">
+                      <span class="slot-title">福岡機場免稅店巡禮，平安返台</span>
+                      <span class="slot-time">13:00 - 16:30</span>
+                    </div>
+                    <p class="slot-desc">搭乘地下鐵 5 分鐘抵達福岡機場，辦理行李託運與出關。在機場免稅店做最後的血拚（獺祭清酒、一蘭拉麵外帶包），隨後搭機返台，結束這趟充實精緻的 5 天北九州鐵道溫泉之旅！</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Sticky Map Side -->
+        <div class="map-sticky">
+          <div class="map-container glass-panel">
+            <h3 class="en-font" style="margin-bottom: 15px; color: var(--primary-sakura);">KYUSHU TRANSIT MAP</h3>
+            
+            <!-- Dynamic Map SVG -->
+            <svg class="map-svg" viewBox="0 0 400 400">
+              <!-- Kyushu land simplified mockup -->
+              <path class="map-bg-land" d="M 50,50 C 120,40 180,30 250,50 C 300,60 380,100 350,180 C 320,250 360,320 280,380 C 200,420 120,380 90,320 C 60,280 40,200 40,120 C 40,80 30,60 50,50 Z" />
+              
+              <!-- Shinkansen Rail Line -->
+              <path class="map-rail-line" d="M 120,80 L 110,120 L 140,200 L 130,280" />
+              <path id="active-rail-line" class="map-rail-line-active" d="" />
+              
+              <!-- Map Connections / JR Rail roads -->
+              <path class="map-rail-line" style="stroke-dasharray: 4 4;" d="M 110,120 L 220,130 L 270,150 L 130,280" />
+              
+              <!-- Map Nodes -->
+              <!-- Hakata / Fukuoka -->
+              <circle id="node-hakata" class="map-node active" cx="120" cy="80" r="7" />
+              <!-- Dazaifu -->
+              <circle id="node-dazaifu" class="map-node" cx="110" cy="120" r="6" />
+              <!-- Yufuin -->
+              <circle id="node-yufuin" class="map-node yufuin" cx="220" cy="130" r="6" />
+              <!-- Beppu -->
+              <circle id="node-beppu" class="map-node yufuin" cx="270" cy="150" r="6" />
+              <!-- Kumamoto -->
+              <circle id="node-kumamoto" class="map-node kumamoto" cx="140" cy="200" r="6" />
+              <!-- Mt Aso -->
+              <circle id="node-aso" class="map-node kumamoto" cx="200" cy="220" r="6" />
+              
+              <!-- Map Node Labels -->
+              <text id="lbl-hakata" class="map-label active" x="135" y="80">福岡 (博多)</text>
+              <text id="lbl-dazaifu" class="map-label" x="50" y="125">太宰府</text>
+              <text id="lbl-yufuin" class="map-label" x="210" y="115">由布院</text>
+              <text id="lbl-beppu" class="map-label" x="285" y="155">別府溫泉</text>
+              <text id="lbl-kumamoto" class="map-label" x="80" y="205">熊本城</text>
+              <text id="lbl-aso" class="map-label" x="215" y="225">阿蘇火山</text>
+            </svg>
+
+            <div class="map-legend">
+              <div class="legend-item">
+                <span class="legend-color" style="background: var(--accent-cyan);"></span>
+                <span>都市 & 購物</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-color" style="background: var(--primary-sakura);"></span>
+                <span>溫泉 & 大自然</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-color" style="background: var(--accent-gold);"></span>
+                <span>歷史古蹟 & 火山</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION: BUDGET PLANNER & ESTIMATE
+         ========================================== -->
+    <section id="budget-section" class="content-section">
+      <div class="section-header">
+        <h2 class="section-title"><span>02.</span> 高 CP 值預算即時計算機</h2>
+        <p class="section-desc">調校您的各項預算，即時算出台幣與日圓的換算金額。我們已為您預載了北九州 5 天 4 夜的優質高 CP 值預估花費。</p>
+      </div>
+
+      <div class="budget-grid">
+        <!-- Interactive Sliders -->
+        <div class="calc-panel glass-panel">
+          <div class="currency-toggle">
+            <h3 style="font-size: 1.3rem;">預算調整滑桿</h3>
+            <div class="currency-badge">當前匯率參考：<span>1 TWD ≈ 4.8 JPY</span></div>
+          </div>
+
+          <div class="input-group">
+            <div class="input-label-row">
+              <span>✈️ 來回機票 (TWD)</span>
+              <span id="val-flights" class="input-val">$12,000</span>
+            </div>
+            <input type="range" id="slide-flights" class="budget-slider" min="6000" max="25000" step="500" value="12000">
+          </div>
+
+          <div class="input-group">
+            <div class="input-label-row">
+              <span>🏨 飯店與溫泉旅館住宿 (TWD)</span>
+              <span id="val-hotels" class="input-val">$9,800</span>
+            </div>
+            <input type="range" id="slide-hotels" class="budget-slider" min="4000" max="30000" step="200" value="9800">
+          </div>
+
+          <div class="input-group">
+            <div class="input-label-row">
+              <span>🎫 交通票券 / JR Pass (TWD)</span>
+              <span id="val-jrpass" class="input-val">$2,400</span>
+            </div>
+            <input type="range" id="slide-jrpass" class="budget-slider" min="2000" max="6000" step="100" value="2400">
+          </div>
+
+          <div class="input-group">
+            <div class="input-label-row">
+              <span>🍜 餐飲與日常門票 (TWD)</span>
+              <span id="val-food" class="input-val">$9,000</span>
+            </div>
+            <input type="range" id="slide-food" class="budget-slider" min="3000" max="20000" step="500" value="9000">
+          </div>
+
+          <div class="input-group">
+            <div class="input-label-row">
+              <span>🛍️ 購物與土產伴手禮 (TWD)</span>
+              <span id="val-shopping" class="input-val">$8,000</span>
+            </div>
+            <input type="range" id="slide-shopping" class="budget-slider" min="2000" max="40000" step="500" value="8000">
+          </div>
+        </div>
+
+        <!-- Real-Time Chart & Sum -->
+        <div class="visualizer-panel glass-panel">
+          <div class="total-budget-card">
+            <div class="total-label">預估總花費估算</div>
+            <div id="total-amount-twd" class="total-amount-large">$41,200</div>
+            <div id="total-amount-jpy" class="total-amount-sub">約 ¥197,760 JPY</div>
+          </div>
+
+          <div class="breakdown-chart">
+            <div class="chart-row flights">
+              <div class="chart-row-header">
+                <span class="chart-label">✈️ 國際來回機票</span>
+                <span id="pct-flights" class="chart-pct">29.1%</span>
+              </div>
+              <div class="chart-bar-bg">
+                <div id="bar-flights" class="chart-bar-fill"></div>
+              </div>
+            </div>
+
+            <div class="chart-row hotels">
+              <div class="chart-row-header">
+                <span class="chart-label">🏨 舒適住宿與溫泉旅館</span>
+                <span id="pct-hotels" class="chart-pct">23.8%</span>
+              </div>
+              <div class="chart-bar-bg">
+                <div id="bar-hotels" class="chart-bar-fill"></div>
+              </div>
+            </div>
+
+            <div class="chart-row jrpass">
+              <div class="chart-row-header">
+                <span class="chart-label">🎫 JR Pass 與市區交通</span>
+                <span id="pct-jrpass" class="chart-pct">5.8%</span>
+              </div>
+              <div class="chart-bar-bg">
+                <div id="bar-jrpass" class="chart-bar-fill"></div>
+              </div>
+            </div>
+
+            <div class="chart-row food">
+              <div class="chart-row-header">
+                <span class="chart-label">🍜 經典在地美食與日常門票</span>
+                <span id="pct-food" class="chart-pct">21.8%</span>
+              </div>
+              <div class="chart-bar-bg">
+                <div id="bar-food" class="chart-bar-fill"></div>
+              </div>
+            </div>
+
+            <div class="chart-row shopping">
+              <div class="chart-row-header">
+                <span class="chart-label">🛍️ 瘋狂購物與特色土產</span>
+                <span id="pct-shopping" class="chart-pct">19.4%</span>
+              </div>
+              <div class="chart-bar-bg">
+                <div id="bar-shopping" class="chart-bar-fill"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION: KYUSHU GOURMET
+         ========================================== -->
+    <section id="gourmet-section" class="content-section">
+      <div class="section-header">
+        <h2 class="section-title"><span>03.</span> 九州必吃美食指南</h2>
+        <p class="section-desc">造訪北九州絕對不能錯過的招牌佳餚。以下是我們特別精選高 CP 值的在地代表美食：</p>
+      </div>
+
+      <div class="gourmet-grid">
+        <!-- Card 1 -->
+        <div class="gourmet-card glass-panel">
+          <div class="gourmet-header">
+            <div class="gourmet-badge">福岡博多</div>
+            <div style="font-size: 1.2rem;">🍜</div>
+          </div>
+          <div class="gourmet-name">博多豚骨拉麵 (Tonkotsu Ramen)</div>
+          <div class="gourmet-desc">全日本聞名的濃郁乳白色大骨湯頭，搭配極細直麵，麵條硬度通常可以客製化（推薦點「硬 - Katame」最能體現博多風格）。</div>
+          <div class="gourmet-recommend">推薦名店：<strong>博多純情拉麵 Shin-Shin / 博多一雙 (極濃起泡系)</strong></div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="gourmet-card glass-panel">
+          <div class="gourmet-header">
+            <div class="gourmet-badge">福岡博多</div>
+            <div style="font-size: 1.2rem;">🍲</div>
+          </div>
+          <div class="gourmet-name">博多牛腸鍋 (Motsunabe)</div>
+          <div class="gourmet-desc">極具地方代表性的火鍋。將彈牙多汁的牛小腸，搭配堆疊如山的韭菜、高麗菜與大蒜，湯頭有醬油、味噌可選，滋味醇厚暖胃。</div>
+          <div class="gourmet-recommend">推薦名店：<strong>もつ鍋 おおやま (Ooyama) / もつ鍋 一花</strong></div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="gourmet-card glass-panel">
+          <div class="gourmet-header">
+            <div class="gourmet-badge">由布院</div>
+            <div style="font-size: 1.2rem;">🍱</div>
+          </div>
+          <div class="gourmet-name">豐後牛釜飯 (Bungo Beef Mabushi)</div>
+          <div class="gourmet-desc">由布院赫赫有名的美食。使用大分縣頂級「豐後牛」切片平鋪在白飯上砂鍋現煮。提供三吃：原味、拌入柚子胡椒等辛香料、最後加入高湯做成茶泡飯。</div>
+          <div class="gourmet-recommend">推薦名店：<strong>由布まぶし 心 (前站店與金鱗湖店)</strong></div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="gourmet-card glass-panel kumamoto">
+          <div class="gourmet-header">
+            <div class="gourmet-badge">熊本阿蘇</div>
+            <div style="font-size: 1.2rem;">🥩</div>
+          </div>
+          <div class="gourmet-name">阿蘇赤牛丼 (Akaushi Don)</div>
+          <div class="gourmet-desc">選用阿蘇火山草原放牧的健康赤牛，烤至恰到好處的粉紅色半熟，切片盛滿在大碗中，中間點綴一顆溫泉蛋與秘製芥末特調醬汁，入口即化。</div>
+          <div class="gourmet-recommend">推薦名店：<strong>阿蘇內牧溫泉「いまきん食堂 (Imakin)」</strong></div>
+        </div>
+      </div>
+
+      <!-- Challenger Game widget -->
+      <div class="challenge-box">
+        <div class="challenge-icon">🐴</div>
+        <div class="challenge-body">
+          <h3>熊本限定！勇者美食挑戰：熊本馬肉刺身 (Basashi)</h3>
+          <p>熊本的馬肉因肉質呈現如櫻花般的粉紅色而又被稱為「櫻肉」。油脂極其細緻，富含膠原蛋白，毫無腥味且極為甘甜，是日本公認的極品美食。你敢在造訪熊本時挑戰看看嗎？</p>
+          <button id="btn-challenge" class="challenge-btn">點擊接受挑戰！</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION: PACKING & PRE-TRIP CHECKLIST
+         ========================================== -->
+    <section id="checklist-section" class="content-section">
+      <div class="section-header">
+        <h2 class="section-title"><span>04.</span> 行前準備與行李打包清單</h2>
+        <p class="section-desc">完成一項就勾選一項！所有勾選進度會**自動儲存於您的瀏覽器中**，重新整理網頁也不會遺失！</p>
+      </div>
+
+      <div class="checklist-container">
+        <!-- Card 1: Pre-trip -->
+        <div class="checklist-card glass-panel">
+          <div class="checklist-title">✈️ 行前必辦重要任務</div>
+          <div class="checklist-progress-bar">
+            <div id="progress-pretrip" class="checklist-progress-fill"></div>
+          </div>
+          <ul id="list-pretrip" class="checklist-list">
+            <!-- Dynamic items -->
+          </ul>
+        </div>
+
+        <!-- Card 2: Packing -->
+        <div class="checklist-card glass-panel packing">
+          <div class="checklist-title">🎒 隨身與行李必備物品</div>
+          <div class="checklist-progress-bar">
+            <div id="progress-packing" class="checklist-progress-fill"></div>
+          </div>
+          <ul id="list-packing" class="checklist-list">
+            <!-- Dynamic items -->
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION: TRAVEL PHRASEBOOK
+         ========================================== -->
+    <section id="phrase-section" class="content-section">
+      <div class="section-header">
+        <h2 class="section-title"><span>05.</span> 九州旅人必備日語單字包</h2>
+        <p class="section-desc">點擊下方卡片，即可模擬「音頻播放」與學習標準羅馬拼音、諧音注音，讓您在九州點拉麵、劃 JR Pass 車位、買免稅品時毫無障礙！</p>
+      </div>
+
+      <!-- Phrase Tabs -->
+      <div class="phrasebook-controls">
+        <button class="phrase-tab active" data-cat="all">全部實用句</button>
+        <button class="phrase-tab" data-cat="jr">🚄 JR 乘車與劃位</button>
+        <button class="phrase-tab" data-cat="dine">🍜 餐廳點餐與屋台</button>
+        <button class="phrase-tab" data-cat="shop">🛍️ 購物與退稅</button>
+        <button class="phrase-tab" data-cat="emergency">🆘 實用求助句</button>
+      </div>
+
+      <!-- Phrases Grid -->
+      <div id="phrase-grid" class="phrase-grid">
+        <!-- Dynamic phrases rendered by JS -->
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
